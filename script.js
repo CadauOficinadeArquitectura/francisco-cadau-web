@@ -33,7 +33,7 @@ const yf=$("#year"),cf=$("#category"),sf=$("#status");
 [...new Set(PROJECTS.map(x=>x.year))].sort((a,b)=>b-a).forEach(x=>yf.add(new Option(x,x)));
 [...new Set(PROJECTS.flatMap(x=>x.categories))].sort((a,b)=>a.localeCompare(b,"es")).forEach(x=>cf.add(new Option(x,x)));
 function filtered(){return PROJECTS.filter(x=>(!yf.value||x.year===Number(yf.value))&&(!cf.value||x.categories.includes(cf.value))&&(!sf.value||x.status===sf.value))}
-function openGallery(project){gallery=project.images;i=0;showImage();$("#lightbox").classList.add("open")}
+function openGallery(project){gallery=project.images;i=0;$("#lbTitle").textContent=project.name+" · "+project.year;showImage();$("#lightbox").classList.add("open")}
 function draw(){const a=filtered();$("#works").innerHTML=a.map(x=>'<article class="work" data-name="'+x.name+'"><img src="'+x.images[0]+'" alt="'+x.name+'" loading="lazy"><h3>'+x.name+'</h3><div>'+x.year+'</div><p>'+x.categories.join(" · ")+' / '+x.status+'</p></article>').join("");document.querySelectorAll(".work").forEach(el=>el.onclick=()=>openGallery(PROJECTS.find(x=>x.name===el.dataset.name)))}
 [yf,cf,sf].forEach(x=>x.onchange=draw);draw();
 $("#showFilters").onclick=()=>$("#filters").classList.toggle("open");
