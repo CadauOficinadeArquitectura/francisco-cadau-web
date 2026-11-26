@@ -184,10 +184,12 @@ const P=[
     "status": "Construido",
     "folder": "2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI",
     "files": [
-      "2011_EMA_Fotografía_General_02_XXXX.JPG"
+      "2011_EMA_Fotografía_General_02_XXXX.JPG",
+      "2011_EMA_Fotografía_General_03_XXXX.ARW"
     ],
     "images": [
-      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
+      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg",
+      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_03_XXXX.jpg"
     ]
   },
   {
