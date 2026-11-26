@@ -1,4 +1,3 @@
-# Prepara copias JPEG optimizadas para la web sin modificar los originales.
 $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName System.Drawing
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -20,14 +19,15 @@ foreach ($file in $files) {
     $image = [System.Drawing.Image]::FromFile($file.FullName)
     try {
         $max = 2400
-        $scale = [Math]::Min(1, $max / [Math]::Max($image.Width, $image.Height))
+        $scale = [Math]::Min(1.0, ($max / [double][Math]::Max($image.Width, $image.Height)))
         $width = [int][Math]::Round($image.Width * $scale)
         $height = [int][Math]::Round($image.Height * $scale)
-        $bitmap = New-Object System.Drawing.Bitmap($width, $height)
+        $bitmap = [System.Drawing.Bitmap]::new($width, $height)
         try {
             $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
             try {
                 $graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+                $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality
                 $graphics.DrawImage($image, 0, 0, $width, $height)
             } finally { $graphics.Dispose() }
             $bitmap.Save($target, [System.Drawing.Imaging.ImageFormat]::Jpeg)
@@ -35,7 +35,7 @@ foreach ($file in $files) {
     } finally { $image.Dispose() }
     $done++
 }
-$raw = Get-ChildItem $source -Recurse -File | Where-Object { @(".cr2", ".arw") -contains $_.Extension.ToLower() }
+$raw = Get-ChildItem $source -Recurse -File | Where-Object { $_.FullName -notlike "$dest*" -and @(".cr2", ".arw") -contains $_.Extension.ToLower() }
 Write-Host ""
 Write-Host "Listo: $done imágenes JPEG preparadas en images\web."
 Write-Host "Archivos RAW pendientes de conversión: $($raw.Count)."
