@@ -184,12 +184,10 @@ const P=[
     "status": "Construido",
     "folder": "2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI",
     "files": [
-      "2011_EMA_Fotografía_General_02_XXXX.JPG",
-      "2011_EMA_Fotografía_General_03_XXXX.ARW"
+      "2011_EMA_Fotografía_General_02_XXXX.JPG"
     ],
     "images": [
-      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg",
-      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_03_XXXX.jpg"
+      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
     ]
   },
   {
@@ -417,7 +415,7 @@ const yf=$("#year"),cf=$("#category"),sf=$("#status");
 [...new Set(PROJECTS.flatMap(x=>x.categories))].sort((a,b)=>a.localeCompare(b,"es")).forEach(x=>cf.add(new Option(x,x)));
 function filtered(){return PROJECTS.filter(x=>(!yf.value||x.year===Number(yf.value))&&(!cf.value||x.categories.includes(cf.value))&&(!sf.value||x.status===sf.value))}
 function openGallery(p){gallery=p.images;i=0;$("#lbTitle").textContent=p.name+" · "+p.year;showImage();$("#lightbox").classList.add("open")}
-function draw(){const a=filtered();$("#works").innerHTML=a.map(x=>'<article class="work" data-name="'+x.name+'"><img src="'+(x.images[0]||"images/hero.jpg")+'" alt="'+x.name+'" loading="lazy"><h3>'+x.name+'</h3><div>'+x.year+'</div><p>'+x.categories.join(" · ")+' / '+x.status+'</p></article>').join("");document.querySelectorAll(".work").forEach(el=>el.onclick=()=>openGallery(PROJECTS.find(x=>x.name===el.dataset.name)))}
+function draw(){const a=filtered();$("#works").innerHTML=a.map(x=>'<article class="work" data-name="'+x.name+'">'+(x.images.length?'<img src="'+x.images[0]+'" alt="'+x.name+'" loading="lazy">':'')+'<h3>'+x.name+'</h3><div>'+x.year+'</div><p>'+x.categories.join(" · ")+' / '+x.status+'</p></article>').join("");document.querySelectorAll(".work").forEach(el=>el.onclick=()=>openGallery(PROJECTS.find(x=>x.name===el.dataset.name)))}
 [yf,cf,sf].forEach(x=>x.onchange=draw);draw();
 $("#showFilters").onclick=()=>$("#filters").classList.toggle("open");
 $("#clear").onclick=()=>{yf.value=cf.value=sf.value="";draw()};
