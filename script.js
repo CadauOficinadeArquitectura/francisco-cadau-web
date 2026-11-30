@@ -442,13 +442,15 @@ const P=[
     "folder": "2025_FAN BUILDING",
     "files": [
       "2025_FB_Fotografía_General_01_COA.jpeg",
-      "2025_FB_Fotografía_General_02_COAA.jpeg"
+      "2025_FB_Fotografía_General_02_COA.jpeg",
+      "2025_FB_Fotografía_General_03_COA.jpeg"
     ],
     "images": [
-      "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_01_COA.jpg",
-      "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_02_COAA.jpg"
+      "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_01_COA.jpeg",
+      "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_02_COA.jpeg",
+      "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_03_COA.jpeg"
     ],
-    "cover": "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_01_COA.jpg"
+    "cover": "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_01_COA.jpeg"
   },
   {
     "year": 2026,
