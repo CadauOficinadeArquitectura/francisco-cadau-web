@@ -9,14 +9,14 @@ const P=[
     "status": "Construido",
     "folder": "1998_CASA PALACIOS",
     "files": [
-      "1998_CP_Fotografía_General_01_XXXX.jpg",
-      "1998_CP_Fotografía_General_02_XXXX.jpg"
+      "1998_CP_01_Fotografía General_COA.JPG",
+      "1998_CP_02_Fotografía General_COA.JPG.JPG"
     ],
     "images": [
-      "images/web/1998_CASA PALACIOS/1998_CP_Fotografía_General_01_XXXX.jpg",
-      "images/web/1998_CASA PALACIOS/1998_CP_Fotografía_General_02_XXXX.jpg"
+      "images/web/1998_CASA PALACIOS/1998_CP_01_Fotografía General_COA.jpg",
+      "images/web/1998_CASA PALACIOS/1998_CP_02_Fotografía General_COA.JPG.jpg"
     ],
-    "cover": "images/web/1998_CASA PALACIOS/1998_CP_Fotografía_General_01_XXXX.jpg"
+    "cover": "images/web/1998_CASA PALACIOS/1998_CP_01_Fotografía General_COA.jpg"
   },
   {
     "year": 1999,
@@ -28,14 +28,14 @@ const P=[
     "status": "Construido",
     "folder": "1999_CASA CASCO NUEVO",
     "files": [
-      "1999_CCN_Fotografía_General_02_COA.jpg",
-      "1999_CCN_Fotografía_General_03_COA.jpg"
+      "1999_CCN_01_Fotografía General_COA.jpg",
+      "1999_CCN_02_Fotografía General_COA.jpg"
     ],
     "images": [
-      "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_02_COA.jpg",
-      "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_03_COA.jpg"
+      "images/web/1999_CASA CASCO NUEVO/1999_CCN_01_Fotografía General_COA.jpg",
+      "images/web/1999_CASA CASCO NUEVO/1999_CCN_02_Fotografía General_COA.jpg"
     ],
-    "cover": "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_02_COA.jpg"
+    "cover": "images/web/1999_CASA CASCO NUEVO/1999_CCN_01_Fotografía General_COA.jpg"
   },
   {
     "year": 1999,
@@ -46,16 +46,16 @@ const P=[
     "status": "Construido",
     "folder": "1999_PARQUE RIBEREÑO VICENTE LOPEZ",
     "files": [
-      "CPVL_fotografia_03.jpg",
-      "CPVL_fotografia_05.jpg",
-      "CPVL_fotografia_07.jpg"
+      "1999_CPVL_01_fotografia general_COA.jpg",
+      "1999_CPVL_02_fotografia general_COA.jpg",
+      "1999_CPVL_03_Detalle_COA.jpg"
     ],
     "images": [
-      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_03.jpg",
-      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_05.jpg",
-      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_07.jpg"
+      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/1999_CPVL_01_fotografia general_COA.jpg",
+      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/1999_CPVL_02_fotografia general_COA.jpg",
+      "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/1999_CPVL_03_Detalle_COA.jpg"
     ],
-    "cover": "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_03.jpg"
+    "cover": "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/1999_CPVL_01_fotografia general_COA.jpg"
   },
   {
     "year": 2003,
@@ -67,18 +67,22 @@ const P=[
     "status": "Construido",
     "folder": "2003_TAMICES",
     "files": [
-      "2003_CDT_Fotografía_Detalle_02_COA.jpg",
-      "2003_CDT_Fotografía_Detalle_03_COA.jpg",
-      "2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
-      "2003_CDT_Fotografía_General_05_COA.jpg"
+      "2003_CDT_01_Fotografía General_Gustavo Sosa Pinilla.jpg",
+      "2003_CDT_02_Fotografía General_COA.jpg",
+      "2003_CDT_03_Fotografía General_COA.jpg",
+      "2003_CDT_04_Fotografía General_Gustavo Sosa Pinilla.jpg",
+      "2003_CDT_05_Fotografía Detalle_COA.jpg",
+      "2003_CDT_06_Fotografía Detalle_COA.jpg"
     ],
     "images": [
-      "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_02_COA.jpg",
-      "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_03_COA.jpg",
-      "images/web/2003_TAMICES/2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
-      "images/web/2003_TAMICES/2003_CDT_Fotografía_General_05_COA.jpg"
+      "images/web/2003_TAMICES/2003_CDT_01_Fotografía General_Gustavo Sosa Pinilla.jpg",
+      "images/web/2003_TAMICES/2003_CDT_02_Fotografía General_COA.jpg",
+      "images/web/2003_TAMICES/2003_CDT_03_Fotografía General_COA.jpg",
+      "images/web/2003_TAMICES/2003_CDT_04_Fotografía General_Gustavo Sosa Pinilla.jpg",
+      "images/web/2003_TAMICES/2003_CDT_05_Fotografía Detalle_COA.jpg",
+      "images/web/2003_TAMICES/2003_CDT_06_Fotografía Detalle_COA.jpg"
     ],
-    "cover": "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_02_COA.jpg"
+    "cover": "images/web/2003_TAMICES/2003_CDT_01_Fotografía General_Gustavo Sosa Pinilla.jpg"
   },
   {
     "year": 2003,
@@ -90,12 +94,16 @@ const P=[
     "status": "Construido",
     "folder": "2003_BROWN´S BROWN HOUSE",
     "files": [
-      "2003_BBH_Fotografía_General_01_COA.jpg"
+      "2003_BBH_01_Fotografía General_COA.jpg",
+      "2003_BBH_02_Fotografía General_COA.jpg",
+      "2003_BBH_03_Detalle_COA.jpg"
     ],
     "images": [
-      "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_Fotografía_General_01_COA.jpg"
+      "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_01_Fotografía General_COA.jpg",
+      "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_02_Fotografía General_COA.jpg",
+      "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_03_Detalle_COA.jpg"
     ],
-    "cover": "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_Fotografía_General_01_COA.jpg"
+    "cover": "images/web/2003_BROWN´S BROWN HOUSE/2003_BBH_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2005,
@@ -107,14 +115,14 @@ const P=[
     "status": "Construido",
     "folder": "2005_CASAS L",
     "files": [
-      "2005_CSL_Fotografía_General_01_COA.jpg",
-      "2005_CSL_Fotografía_General_02_Gustavo sosa pinilla.jpg"
+      "2005_CSL_01_Fotografía General_COA.jpg",
+      "2005_CSL_02_Fotografía General_COA.jpg.tif"
     ],
     "images": [
-      "images/web/2005_CASAS L/2005_CSL_Fotografía_General_01_COA.jpg",
-      "images/web/2005_CASAS L/2005_CSL_Fotografía_General_02_Gustavo sosa pinilla.jpg"
+      "images/web/2005_CASAS L/2005_CSL_01_Fotografía General_COA.jpg",
+      "images/web/2005_CASAS L/2005_CSL_02_Fotografía General_COA.jpg.jpg"
     ],
-    "cover": "images/web/2005_CASAS L/2005_CSL_Fotografía_General_01_COA.jpg"
+    "cover": "images/web/2005_CASAS L/2005_CSL_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2008,
@@ -126,14 +134,16 @@ const P=[
     "status": "Construido",
     "folder": "2008_4 CASAS CON PATIO",
     "files": [
-      "2003_4CPF_Fotografía_General_01_Gustavo sosa pinilla.jpg",
-      "2003_4CPF_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "2003_4CPF_01_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2003_4CPF_02_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2003_4CPF_03_Fotografía General_Gustavo sosa pinilla.JPG"
     ],
     "images": [
-      "images/web/2008_4 CASAS CON PATIO/2003_4CPF_Fotografía_General_01_Gustavo sosa pinilla.jpg",
-      "images/web/2008_4 CASAS CON PATIO/2003_4CPF_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "images/web/2008_4 CASAS CON PATIO/2003_4CPF_01_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2008_4 CASAS CON PATIO/2003_4CPF_02_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2008_4 CASAS CON PATIO/2003_4CPF_03_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
-    "cover": "images/web/2008_4 CASAS CON PATIO/2003_4CPF_Fotografía_General_01_Gustavo sosa pinilla.jpg"
+    "cover": "images/web/2008_4 CASAS CON PATIO/2003_4CPF_01_Fotografía General_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2009,
@@ -145,14 +155,18 @@ const P=[
     "status": "Construido",
     "folder": "2009_5 CASAS EN BLOQUE",
     "files": [
-      "2009_4CB_Fotografía_General_02_Gustavo sosa pinilla.jpg",
-      "2009_4CB_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "2009_4CB_01_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2009_4CB_02_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2009_4CB_03_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2009_4CB_04_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
     "images": [
-      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_02_Gustavo sosa pinilla.jpg",
-      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_01_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_02_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_03_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_04_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
-    "cover": "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_02_Gustavo sosa pinilla.jpg"
+    "cover": "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_01_Fotografía General_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2010,
@@ -163,9 +177,19 @@ const P=[
     "name": "Edificio de departamentos Mirasole Matheu",
     "status": "Construido",
     "folder": "2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU",
-    "files": [],
-    "images": [],
-    "cover": null
+    "files": [
+      "2010_EMM_01_Fotografía General_COA.JPG",
+      "2010_EMM_02_Fotografía General_COA.jpg",
+      "2010_EMM_03_Fotografía General_COA.JPG",
+      "2010_EMM_04_Fotografía General_COA.JPG"
+    ],
+    "images": [
+      "images/web/2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU/2010_EMM_01_Fotografía General_COA.jpg",
+      "images/web/2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU/2010_EMM_02_Fotografía General_COA.jpg",
+      "images/web/2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU/2010_EMM_03_Fotografía General_COA.jpg",
+      "images/web/2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU/2010_EMM_04_Fotografía General_COA.jpg"
+    ],
+    "cover": "images/web/2010_EDIFICIO DE DEPARTAMENTOS MIRASOLE MATHEU/2010_EMM_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2010,
@@ -177,12 +201,12 @@ const P=[
     "status": "Construido",
     "folder": "2010_QUINCHO BBH1",
     "files": [
-      "2010_QBBH1_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "2010_QBBH1_01_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
     "images": [
-      "images/web/2010_QUINCHO BBH1/2010_QBBH1_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "images/web/2010_QUINCHO BBH1/2010_QBBH1_01_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
-    "cover": "images/web/2010_QUINCHO BBH1/2010_QBBH1_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+    "cover": "images/web/2010_QUINCHO BBH1/2010_QBBH1_01_Fotografía General_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2011,
@@ -194,12 +218,12 @@ const P=[
     "status": "Construido",
     "folder": "2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI",
     "files": [
-      "2011_EMA_Fotografía_General_02_XXXX.jpg"
+      "2011_EMA_01_Fotografía General_COA.JPG"
     ],
     "images": [
-      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
+      "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_01_Fotografía General_COA.jpg"
     ],
-    "cover": "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
+    "cover": "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2012,
@@ -211,14 +235,14 @@ const P=[
     "status": "Construido",
     "folder": "2012_CASA GUARDABARRERA",
     "files": [
-      "2012_CGB_Fotografía_General_01_Javier agustin rojas.jpg",
-      "2012_CGB_Fotografía_General_03_Javier agustin rojas.jpg"
+      "2012_CGB_01_Fotografía General_Javier agustin rojas.jpg",
+      "2012_CGB_02_Fotografía General_Javier agustin rojas.jpg"
     ],
     "images": [
-      "images/web/2012_CASA GUARDABARRERA/2012_CGB_Fotografía_General_01_Javier agustin rojas.jpg",
-      "images/web/2012_CASA GUARDABARRERA/2012_CGB_Fotografía_General_03_Javier agustin rojas.jpg"
+      "images/web/2012_CASA GUARDABARRERA/2012_CGB_01_Fotografía General_Javier agustin rojas.jpg",
+      "images/web/2012_CASA GUARDABARRERA/2012_CGB_02_Fotografía General_Javier agustin rojas.jpg"
     ],
-    "cover": "images/web/2012_CASA GUARDABARRERA/2012_CGB_Fotografía_General_01_Javier agustin rojas.jpg"
+    "cover": "images/web/2012_CASA GUARDABARRERA/2012_CGB_01_Fotografía General_Javier agustin rojas.jpg"
   },
   {
     "year": 2013,
@@ -228,9 +252,13 @@ const P=[
     "name": "Local Estrada",
     "status": "Construido",
     "folder": "2013_LOCAL ESTRADA",
-    "files": [],
-    "images": [],
-    "cover": null
+    "files": [
+      "2013_555_01_Fotografía General_COA.jpg"
+    ],
+    "images": [
+      "images/web/2013_LOCAL ESTRADA/2013_555_01_Fotografía General_COA.jpg"
+    ],
+    "cover": "images/web/2013_LOCAL ESTRADA/2013_555_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2016,
@@ -241,12 +269,14 @@ const P=[
     "status": "Construido",
     "folder": "2016_CLUB SOCIAL CAMPANA",
     "files": [
-      "2016_CSC_Fotografía_General_01_XXXX.jpg"
+      "2016_CSC_01_Fotografía General_COA.jpg",
+      "2016_CSC_02_Fotografía General_COA.jpg"
     ],
     "images": [
-      "images/web/2016_CLUB SOCIAL CAMPANA/2016_CSC_Fotografía_General_01_XXXX.jpg"
+      "images/web/2016_CLUB SOCIAL CAMPANA/2016_CSC_01_Fotografía General_COA.jpg",
+      "images/web/2016_CLUB SOCIAL CAMPANA/2016_CSC_02_Fotografía General_COA.jpg"
     ],
-    "cover": "images/web/2016_CLUB SOCIAL CAMPANA/2016_CSC_Fotografía_General_01_XXXX.jpg"
+    "cover": "images/web/2016_CLUB SOCIAL CAMPANA/2016_CSC_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2018,
@@ -257,18 +287,26 @@ const P=[
     "status": "Construido",
     "folder": "2018_CASA MILANO CENTRALE",
     "files": [
-      "2018_CMC_Fotografía_Detalle_02_COA.jpg",
-      "2018_CMC_Fotografía_Detalle_04_COA.jpg",
-      "2018_CMC_Fotografía_General_01_COA.jpg",
-      "2018_CMC_Fotografía_General_05_COA.jpg"
+      "2018_CMC_01_Fotografía General_COA.jpg",
+      "2018_CMC_02_Fotografía General_COA.jpg",
+      "2018_CMC_03_Fotografía General_COA.jpg",
+      "2018_CMC_04_Fotografía General_COA.jpg",
+      "2018_CMC_05_Fotografía General_COA.jpg",
+      "2018_CMC_06_Fotografía General_COA.jpg",
+      "2018_CMC_07_Fotografía Detalle_COA.jpg.jpg",
+      "2018_CMC_08_Fotografía Detalle_COA.jpg"
     ],
     "images": [
-      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_02_COA.jpg",
-      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_04_COA.jpg",
-      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_01_COA.jpg",
-      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_05_COA.jpg"
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_01_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_02_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_03_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_04_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_05_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_06_Fotografía General_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_07_Fotografía Detalle_COA.jpg.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_08_Fotografía Detalle_COA.jpg"
     ],
-    "cover": "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_02_COA.jpg"
+    "cover": "images/web/2018_CASA MILANO CENTRALE/2018_CMC_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2020,
@@ -280,16 +318,16 @@ const P=[
     "status": "Construido",
     "folder": "2020_QUINCHO LG",
     "files": [
-      "2020_QLG_Fotografía_General_04a_COA.jpg",
-      "2020_QLG_Fotografía_General_06_COA.jpg",
-      "2020_QLG_Fotografía_General_11_COA.jpg"
+      "2020_QLG_01_Fotografía General_COA.jpg",
+      "2020_QLG_02_Fotografía General_COA.jpg",
+      "2020_QLG_03_Fotografía Detalle_COA.jpg"
     ],
     "images": [
-      "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_04a_COA.jpg",
-      "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_06_COA.jpg",
-      "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_11_COA.jpg"
+      "images/web/2020_QUINCHO LG/2020_QLG_01_Fotografía General_COA.jpg",
+      "images/web/2020_QUINCHO LG/2020_QLG_02_Fotografía General_COA.jpg",
+      "images/web/2020_QUINCHO LG/2020_QLG_03_Fotografía Detalle_COA.jpg"
     ],
-    "cover": "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_04a_COA.jpg"
+    "cover": "images/web/2020_QUINCHO LG/2020_QLG_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2021,
@@ -315,20 +353,20 @@ const P=[
       "2021_ED_12_Fotografía General_Gustavo sosa pinilla.JPG"
     ],
     "images": [
-      "images/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_02_Fotografía General_Gustavo sosa pinilla.JPG",
-      "images/2021_EDIFICIO DAMERO/2021_ED_03_Fotografía General_COA.JPG",
-      "images/2021_EDIFICIO DAMERO/2021_ED_04_Fotografía General_Gustavo sosa pinilla.JPG",
-      "images/2021_EDIFICIO DAMERO/2021_ED_05_Fotografía General_Gustavo sosa pinilla.JPG",
-      "images/2021_EDIFICIO DAMERO/2021_ED_06_Fotografía General_Gustavo sosa pinilla.JPG",
-      "images/2021_EDIFICIO DAMERO/2021_ED_07_Fotografía General_Gustavo sosa pinilla.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_08_Fotografía Detalle_COA.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_09_Fotografía Detalle_COA.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_10_Fotografía Detalle_COA.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_11_Fotografía Detalle_COA.jpg",
-      "images/2021_EDIFICIO DAMERO/2021_ED_12_Fotografía General_Gustavo sosa pinilla.JPG"
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_02_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_03_Fotografía General_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_04_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_05_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_06_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_07_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_08_Fotografía Detalle_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_09_Fotografía Detalle_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_10_Fotografía Detalle_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_11_Fotografía Detalle_COA.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_12_Fotografía General_Gustavo sosa pinilla.jpg"
     ],
-    "cover": "images/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg"
+    "cover": "images/web/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2021,
@@ -340,12 +378,14 @@ const P=[
     "status": "Construido",
     "folder": "2021_DEPARTAMENTOS FAB HOUSES",
     "files": [
-      "2021_FH_Fotografía_General_04_COA.jpg"
+      "2021_FH_01_Fotografía General_COA.jpg",
+      "2021_FH_02_Fotografía General_COA.jpg"
     ],
     "images": [
-      "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_Fotografía_General_04_COA.jpg"
+      "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_01_Fotografía General_COA.jpg",
+      "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_02_Fotografía General_COA.jpg"
     ],
-    "cover": "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_Fotografía_General_04_COA.jpg"
+    "cover": "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2021,
@@ -357,18 +397,20 @@ const P=[
     "status": "Construido",
     "folder": "2021_CASA DE LA LAGUNA",
     "files": [
-      "2021_CL_Fotografía_Detalle_05_Albano García.jpg",
-      "2021_CL_Fotografía_General_01_Albano García.jpg",
-      "2021_CL_Fotografía_General_03_Albano García.jpg",
-      "2021_CL_Fotografía_General_05_Albano García.jpg"
+      "2021_CL_01_Fotografía General_Albano García.jpg",
+      "2021_CL_02_Fotografía General_Albano García.jpg",
+      "2021_CL_03_Fotografía General_Albano García.jpg",
+      "2021_CL_04_Fotografía General_Albano García.jpg",
+      "2021_CL_05_Fotografía General_Albano García.jpg"
     ],
     "images": [
-      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_Detalle_05_Albano García.jpg",
-      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_01_Albano García.jpg",
-      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_03_Albano García.jpg",
-      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_05_Albano García.jpg"
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_01_Fotografía General_Albano García.jpg",
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_02_Fotografía General_Albano García.jpg",
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_03_Fotografía General_Albano García.jpg",
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_04_Fotografía General_Albano García.jpg",
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_05_Fotografía General_Albano García.jpg"
     ],
-    "cover": "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_Detalle_05_Albano García.jpg"
+    "cover": "images/web/2021_CASA DE LA LAGUNA/2021_CL_01_Fotografía General_Albano García.jpg"
   },
   {
     "year": 2022,
@@ -399,8 +441,8 @@ const P=[
     "status": "Construido",
     "folder": "2025_FAN BUILDING",
     "files": [
-      "2025_FB_Fotografía_General_01_COA.jpg",
-      "2025_FB_Fotografía_General_02_COAA.jpg"
+      "2025_FB_Fotografía_General_01_COA.jpeg",
+      "2025_FB_Fotografía_General_02_COAA.jpeg"
     ],
     "images": [
       "images/web/2025_FAN BUILDING/2025_FB_Fotografía_General_01_COA.jpg",
