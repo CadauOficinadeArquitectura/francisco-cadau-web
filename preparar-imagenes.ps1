@@ -36,6 +36,23 @@ foreach ($file in $files) {
     try {
         $image = [System.Drawing.Image]::FromFile($file.FullName)
         try {
+            # Aplicar la orientación EXIF antes de redimensionar.
+            # Algunos visores de Windows la interpretan, pero la conversión anterior no.
+            try {
+                $orientation = $image.GetPropertyItem(0x0112).Value[0]
+                switch ([int]$orientation) {
+                    2 { $image.RotateFlip([System.Drawing.RotateFlipType]::RotateNoneFlipX) }
+                    3 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate180FlipNone) }
+                    4 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate180FlipX) }
+                    5 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate90FlipX) }
+                    6 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate90FlipNone) }
+                    7 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate270FlipX) }
+                    8 { $image.RotateFlip([System.Drawing.RotateFlipType]::Rotate270FlipNone) }
+                }
+            } catch {
+                # Si la foto no tiene metadatos EXIF de orientación, se usa tal como está.
+            }
+
             $max = 2400
             $scale = [Math]::Min(1.0, ($max / [double][Math]::Max($image.Width, $image.Height)))
             $width = [Math]::Max(1, [int][Math]::Round($image.Width * $scale))
