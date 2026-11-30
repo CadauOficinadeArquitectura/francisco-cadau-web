@@ -35,7 +35,7 @@ const P=[
       "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_02_COA.jpg",
       "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_03_COA.jpg"
     ],
-    "cover": null
+    "cover": "images/web/1999_CASA CASCO NUEVO/1999_CCN_Fotografía_General_02_COA.jpg"
   },
   {
     "year": 1999,
@@ -55,7 +55,7 @@ const P=[
       "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_05.jpg",
       "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_07.jpg"
     ],
-    "cover": null
+    "cover": "images/web/1999_PARQUE RIBEREÑO VICENTE LOPEZ/CPVL_fotografia_03.jpg"
   },
   {
     "year": 2003,
@@ -152,7 +152,7 @@ const P=[
       "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_02_Gustavo sosa pinilla.jpg",
       "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_03_Gustavo sosa pinilla.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2009_5 CASAS EN BLOQUE/2009_4CB_Fotografía_General_02_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2010,
@@ -182,7 +182,7 @@ const P=[
     "images": [
       "images/web/2010_QUINCHO BBH1/2010_QBBH1_Fotografía_General_03_Gustavo sosa pinilla.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2010_QUINCHO BBH1/2010_QBBH1_Fotografía_General_03_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2011,
@@ -199,7 +199,7 @@ const P=[
     "images": [
       "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2011_EDIFICIO DE DEPARTAMENTOS MIRASOLES ALBERDI/2011_EMA_Fotografía_General_02_XXXX.jpg"
   },
   {
     "year": 2012,
@@ -289,7 +289,7 @@ const P=[
       "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_06_COA.jpg",
       "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_11_COA.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2020_QUINCHO LG/2020_QLG_Fotografía_General_04a_COA.jpg"
   },
   {
     "year": 2021,
@@ -327,7 +327,7 @@ const P=[
     "images": [
       "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_Fotografía_General_04_COA.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2021_DEPARTAMENTOS FAB HOUSES/2021_FH_Fotografía_General_04_COA.jpg"
   },
   {
     "year": 2021,
@@ -369,7 +369,7 @@ const P=[
       "images/web/2022_CASA DEL ALTEADO/2022_CA_Fotografía_General_02_COA.jpg",
       "images/web/2022_CASA DEL ALTEADO/2022_CA_Fotografía_General_03_COA.jpg"
     ],
-    "cover": null
+    "cover": "images/web/2022_CASA DEL ALTEADO/2022_CA_Fotografía_General_02_COA.jpg"
   },
   {
     "year": 2026,
