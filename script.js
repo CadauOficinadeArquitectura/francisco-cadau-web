@@ -301,16 +301,34 @@ const P=[
     "status": "Construido",
     "folder": "2021_EDIFICIO DAMERO",
     "files": [
-      "2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg",
-      "2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
-      "2021_ED_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "2021_ED_01_Fotografía General_COA.jpg",
+      "2021_ED_02_Fotografía General_Gustavo sosa pinilla.JPG",
+      "2021_ED_03_Fotografía General_COA.JPG",
+      "2021_ED_04_Fotografía General_Gustavo sosa pinilla.JPG",
+      "2021_ED_05_Fotografía General_Gustavo sosa pinilla.JPG",
+      "2021_ED_06_Fotografía General_Gustavo sosa pinilla.JPG",
+      "2021_ED_07_Fotografía General_Gustavo sosa pinilla.jpg",
+      "2021_ED_08_Fotografía Detalle_COA.jpg",
+      "2021_ED_09_Fotografía Detalle_COA.jpg",
+      "2021_ED_10_Fotografía Detalle_COA.jpg",
+      "2021_ED_11_Fotografía Detalle_COA.jpg",
+      "2021_ED_12_Fotografía General_Gustavo sosa pinilla.JPG"
     ],
     "images": [
-      "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg",
-      "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
-      "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_03_Gustavo sosa pinilla.jpg"
+      "images/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_02_Fotografía General_Gustavo sosa pinilla.JPG",
+      "images/2021_EDIFICIO DAMERO/2021_ED_03_Fotografía General_COA.JPG",
+      "images/2021_EDIFICIO DAMERO/2021_ED_04_Fotografía General_Gustavo sosa pinilla.JPG",
+      "images/2021_EDIFICIO DAMERO/2021_ED_05_Fotografía General_Gustavo sosa pinilla.JPG",
+      "images/2021_EDIFICIO DAMERO/2021_ED_06_Fotografía General_Gustavo sosa pinilla.JPG",
+      "images/2021_EDIFICIO DAMERO/2021_ED_07_Fotografía General_Gustavo sosa pinilla.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_08_Fotografía Detalle_COA.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_09_Fotografía Detalle_COA.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_10_Fotografía Detalle_COA.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_11_Fotografía Detalle_COA.jpg",
+      "images/2021_EDIFICIO DAMERO/2021_ED_12_Fotografía General_Gustavo sosa pinilla.JPG"
     ],
-    "cover": "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg"
+    "cover": "images/2021_EDIFICIO DAMERO/2021_ED_01_Fotografía General_COA.jpg"
   },
   {
     "year": 2021,
