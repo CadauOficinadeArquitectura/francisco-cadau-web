@@ -67,18 +67,18 @@ const P=[
     "status": "Construido",
     "folder": "2003_TAMICES",
     "files": [
-      "2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
       "2003_CDT_Fotografía_Detalle_02_COA.jpg",
       "2003_CDT_Fotografía_Detalle_03_COA.jpg",
+      "2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
       "2003_CDT_Fotografía_General_05_COA.jpg"
     ],
     "images": [
-      "images/web/2003_TAMICES/2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
       "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_02_COA.jpg",
       "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_03_COA.jpg",
+      "images/web/2003_TAMICES/2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg",
       "images/web/2003_TAMICES/2003_CDT_Fotografía_General_05_COA.jpg"
     ],
-    "cover": "images/web/2003_TAMICES/2003_CDT_Fotografía_General_01_Gustavo Sosa Pinilla.jpg"
+    "cover": "images/web/2003_TAMICES/2003_CDT_Fotografía_Detalle_02_COA.jpg"
   },
   {
     "year": 2003,
@@ -257,18 +257,18 @@ const P=[
     "status": "Construido",
     "folder": "2018_CASA MILANO CENTRALE",
     "files": [
-      "2018_CMC_Fotografía_General_01_COA.jpg",
       "2018_CMC_Fotografía_Detalle_02_COA.jpg",
       "2018_CMC_Fotografía_Detalle_04_COA.jpg",
+      "2018_CMC_Fotografía_General_01_COA.jpg",
       "2018_CMC_Fotografía_General_05_COA.jpg"
     ],
     "images": [
-      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_01_COA.jpg",
       "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_02_COA.jpg",
       "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_04_COA.jpg",
+      "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_01_COA.jpg",
       "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_05_COA.jpg"
     ],
-    "cover": "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_General_01_COA.jpg"
+    "cover": "images/web/2018_CASA MILANO CENTRALE/2018_CMC_Fotografía_Detalle_02_COA.jpg"
   },
   {
     "year": 2020,
@@ -301,16 +301,16 @@ const P=[
     "status": "Construido",
     "folder": "2021_EDIFICIO DAMERO",
     "files": [
-      "2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
       "2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg",
+      "2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
       "2021_ED_Fotografía_General_03_Gustavo sosa pinilla.jpg"
     ],
     "images": [
-      "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
       "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg",
+      "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg",
       "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_03_Gustavo sosa pinilla.jpg"
     ],
-    "cover": "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_General_01_Gustavo sosa pinilla.jpg"
+    "cover": "images/web/2021_EDIFICIO DAMERO/2021_ED_Fotografía_Detalle_01_Gustavo sosa pinilla.jpg"
   },
   {
     "year": 2021,
@@ -339,18 +339,18 @@ const P=[
     "status": "Construido",
     "folder": "2021_CASA DE LA LAGUNA",
     "files": [
-      "2021_CL_Fotografía_General_01_Albano García.jpg",
       "2021_CL_Fotografía_Detalle_05_Albano García.jpg",
+      "2021_CL_Fotografía_General_01_Albano García.jpg",
       "2021_CL_Fotografía_General_03_Albano García.jpg",
       "2021_CL_Fotografía_General_05_Albano García.jpg"
     ],
     "images": [
-      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_01_Albano García.jpg",
       "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_Detalle_05_Albano García.jpg",
+      "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_01_Albano García.jpg",
       "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_03_Albano García.jpg",
       "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_05_Albano García.jpg"
     ],
-    "cover": "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_General_01_Albano García.jpg"
+    "cover": "images/web/2021_CASA DE LA LAGUNA/2021_CL_Fotografía_Detalle_05_Albano García.jpg"
   },
   {
     "year": 2022,
